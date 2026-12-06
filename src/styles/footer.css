@@ -1,0 +1,22 @@
+
+.footer {
+  background-color: var(--primary-color);
+  color: var(--white);
+  text-align: center;
+  padding: 40px 5%;
+}
+
+.footer h3 {
+  font-family: Georgia, serif;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.footer p {
+  color: #dddddd;
+}
+
+.copyright {
+  font-size: 13px;
+  margin-top: 25px;
+}

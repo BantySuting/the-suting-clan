@@ -1,0 +1,34 @@
+
+/* Website colour palette */
+:root {
+  --primary-color: #183d32;
+  --accent-color: #c4a265;
+  --background-color: #f7f4ea;
+  --text-color: #252525;
+  --white: #ffffff;
+}
+
+/* Reset default browser styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global website styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
