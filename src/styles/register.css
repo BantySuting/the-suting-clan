@@ -1,0 +1,312 @@
+/* 1. Main registration container */
+
+.register-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* 2. Registration heading */
+
+.register-heading {
+    background-color: #24543d;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 12px 12px 0 0;
+}
+
+.register-logo {
+    font-size: 45px;
+}
+
+.register-heading h1 {
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.register-heading p {
+    font-size: 15px;
+    color: #e1e9e4;
+}
+
+/* 3. Main registration form */
+
+.register-form {
+    background-color: #ffffff;
+    color: #24332b;
+    padding: 35px;
+    border: 1px solid #dce4de;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.required-note {
+    font-size: 13px;
+    color: #666666;
+    margin-bottom: 20px;
+}
+
+/* 4. Section headings */
+
+.section-heading {
+    color: #24543d;
+    font-size: 19px;
+    margin: 30px 0 22px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #dce7df;
+}
+
+/* 5. Form layout */
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.register-form .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+    min-width: 0;
+}
+
+.register-form .form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #24332b;
+}
+
+/* 6. Input fields */
+
+.register-form input:not([type="checkbox"]),
+.register-form select,
+.register-form textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ccd5cf;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #24332b;
+    font-family: inherit;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.register-form input:focus,
+.register-form select:focus,
+.register-form textarea:focus {
+    outline: none;
+    border-color: #24543d;
+    box-shadow: 0 0 0 3px rgba(36, 84, 61, 0.12);
+}
+
+.register-form textarea {
+    resize: vertical;
+}
+
+.register-form small {
+    font-size: 12px;
+    line-height: 1.7;
+    color: #666666;
+}
+
+/* 7. Mobile number field */
+
+.phone-input {
+    display: flex;
+    align-items: stretch;
+}
+
+.country-code {
+    display: flex;
+    align-items: center;
+    background-color: #eef3ef;
+    border: 1px solid #ccd5cf;
+    border-right: none;
+    border-radius: 6px 0 0 6px;
+    padding: 0 12px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.register-form .phone-input input {
+    border-radius: 0 6px 6px 0;
+    min-width: 0;
+}
+
+/* 8. Passport photograph */
+
+.register-form .photo-group {
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    background-color: #f7faf8;
+    border: 1px solid #e0e8e2;
+    border-radius: 8px;
+}
+
+.photo-preview {
+    width: 112px;
+    height: 144px;
+    border: 2px dashed #aabbb0;
+    border-radius: 6px;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    color: #777777;
+    font-size: 13px;
+}
+
+.photo-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.register-form input[type="file"] {
+    max-width: 340px;
+}
+
+.photo-instructions {
+    text-align: center;
+}
+
+.register-form .photo-success {
+    color: #237a3b;
+    font-weight: 600;
+}
+
+.register-form .photo-error {
+    color: #b42318;
+}
+
+/* 9. Declaration checkboxes */
+
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+.checkbox-group input {
+    width: 17px;
+    height: 17px;
+    margin-top: 3px;
+    flex-shrink: 0;
+    accent-color: #24543d;
+}
+
+/* 10. Form messages */
+
+.form-error {
+    background-color: #fff1f0;
+    border: 1px solid #efb4b0;
+    color: #b42318;
+    padding: 14px;
+    border-radius: 6px;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+.form-success {
+    background-color: #eaf6ed;
+    border: 1px solid #b7d9bf;
+    color: #237a3b;
+    padding: 14px;
+    border-radius: 6px;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+/* 11. Submit button */
+
+.register-button {
+    width: 100%;
+    padding: 15px;
+    background-color: #24543d;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.register-button:hover {
+    background-color: #193e2c;
+}
+
+.register-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.approval-note {
+    text-align: center;
+    color: #666666;
+    font-size: 13px;
+    margin-top: 18px;
+}
+
+/* 12. Mobile responsiveness */
+
+@media (max-width: 600px) {
+
+    .register-container {
+        margin: 15px auto;
+        padding: 12px;
+    }
+
+    .register-form {
+        padding: 20px;
+    }
+
+    .register-heading h1 {
+        font-size: 23px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .section-heading {
+        font-size: 17px;
+    }
+
+    .register-button {
+        font-size: 14px;
+    }
+
+}
+
+/* Disabled registration fields */
+
+.register-form input:disabled,
+.register-form select:disabled {
+    background-color: #f1f3f2;
+    color: #888888;
+    cursor: not-allowed;
+}
+
+/* Dropdown appearance */
+
+.register-form select {
+    cursor: pointer;
+}
+
+.register-form select:disabled {
+    cursor: not-allowed;
+}
